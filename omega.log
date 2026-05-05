@@ -1,0 +1,50 @@
+2026-05-03 20:30:02,537 [__main__] INFO — [MT5] Connecté
+2026-05-03 20:30:02,538 [discord.client] WARNING — PyNaCl is not installed, voice will NOT be supported
+2026-05-03 20:30:02,538 [discord.client] WARNING — davey is not installed, voice will NOT be supported
+2026-05-03 20:30:02,538 [__main__] INFO — [Omega] Initialisé | Balance=4131.92$ | Paires=['XAUUSD', 'EURUSD', 'GBPUSD']
+2026-05-03 20:30:02,540 [discord.ext.commands.bot] WARNING — Privileged message content intent is missing, commands may not work as expected.
+2026-05-03 20:30:02,540 [discord.client] INFO — logging in using static token
+2026-05-03 20:30:02,541 [__main__] INFO — [Omega] Boucle de trading démarrée
+2026-05-03 20:30:04,610 [discord.gateway] INFO — Shard ID None has connected to Gateway (Session ID: a79a26a646d3fa3d767a16b5cff18b02).
+2026-05-03 20:30:06,619 [__main__] INFO — [Discord] Connecté : Chouchou Alpha#6729
+2026-05-03 20:30:06,943 [__main__] INFO — [Discord] 8 commandes synchronisées
+2026-05-03 20:47:26,409 [__main__] INFO — [MT5] Connecté
+2026-05-03 20:47:26,410 [discord.client] WARNING — PyNaCl is not installed, voice will NOT be supported
+2026-05-03 20:47:26,410 [discord.client] WARNING — davey is not installed, voice will NOT be supported
+2026-05-03 20:47:26,410 [__main__] INFO — [Omega] Initialisé | Balance=4094.91$ | Paires=['XAUUSD', 'EURUSD', 'GBPUSD']
+2026-05-03 20:47:26,411 [discord.ext.commands.bot] WARNING — Privileged message content intent is missing, commands may not work as expected.
+2026-05-03 20:47:26,411 [discord.client] INFO — logging in using static token
+2026-05-03 20:47:26,412 [__main__] INFO — [Omega] Boucle de trading démarrée
+2026-05-03 20:47:28,050 [discord.gateway] INFO — Shard ID None has connected to Gateway (Session ID: 435e59def0926b9b6c9fe5553dc80a40).
+2026-05-03 20:47:30,064 [__main__] INFO — [Discord] Connecté : Chouchou Alpha#6729
+2026-05-03 20:47:30,379 [__main__] INFO — [Discord] 8 commandes synchronisées
+2026-05-03 20:48:13,650 [__main__] INFO — [MT5] Connecté
+2026-05-03 20:48:13,651 [discord.client] WARNING — PyNaCl is not installed, voice will NOT be supported
+2026-05-03 20:48:13,651 [discord.client] WARNING — davey is not installed, voice will NOT be supported
+2026-05-03 20:48:13,651 [__main__] INFO — [Omega] Initialisé | Balance=4092.90$ | Paires=['XAUUSD', 'EURUSD', 'GBPUSD', 'BTCUSD']
+2026-05-03 20:48:13,652 [discord.ext.commands.bot] WARNING — Privileged message content intent is missing, commands may not work as expected.
+2026-05-03 20:48:13,652 [discord.client] INFO — logging in using static token
+2026-05-03 20:48:13,653 [__main__] INFO — [Omega] Boucle de trading démarrée
+2026-05-03 20:48:15,597 [discord.gateway] INFO — Shard ID None has connected to Gateway (Session ID: bd2d27f0d1fd4b0a09ca3043c280e1aa).
+2026-05-03 20:48:17,644 [__main__] INFO — [Discord] Connecté : Chouchou Alpha#6729
+2026-05-03 20:48:17,929 [__main__] INFO — [Discord] 8 commandes synchronisées
+2026-05-03 20:54:21,504 [__main__] INFO — [MT5] Connecté
+2026-05-03 20:54:21,505 [discord.client] WARNING — PyNaCl is not installed, voice will NOT be supported
+2026-05-03 20:54:21,505 [discord.client] WARNING — davey is not installed, voice will NOT be supported
+2026-05-03 20:54:21,506 [__main__] INFO — [Omega] Initialisé | Balance=4035.60$ | Paires=['XAUUSD', 'EURUSD', 'GBPUSD', 'BTCUSD']
+2026-05-03 20:54:21,507 [discord.ext.commands.bot] WARNING — Privileged message content intent is missing, commands may not work as expected.
+2026-05-03 20:54:21,507 [discord.client] INFO — logging in using static token
+2026-05-03 20:54:21,508 [__main__] INFO — [Omega] Boucle de trading démarrée
+2026-05-03 20:54:23,093 [discord.gateway] INFO — Shard ID None has connected to Gateway (Session ID: 88436902a4dbac05734ee172d8a1b4e6).
+2026-05-03 20:54:25,104 [__main__] INFO — [Discord] Connecté : Chouchou Alpha#6729
+2026-05-03 20:54:25,383 [__main__] INFO — [Discord] 8 commandes synchronisées
+2026-05-04 01:43:33,532 [__main__] INFO — [MT5] Connecté
+2026-05-04 01:43:33,533 [discord.client] WARNING — PyNaCl is not installed, voice will NOT be supported
+2026-05-04 01:43:33,533 [discord.client] WARNING — davey is not installed, voice will NOT be supported
+2026-05-04 01:43:33,534 [__main__] INFO — [Omega] Initialisé | Balance=4033.37$ | Paires=['XAUUSD', 'EURUSD', 'GBPUSD', 'BTCUSD']
+2026-05-04 01:43:33,536 [discord.ext.commands.bot] WARNING — Privileged message content intent is missing, commands may not work as expected.
+2026-05-04 01:43:33,537 [discord.client] INFO — logging in using static token
+2026-05-04 01:43:33,538 [__main__] INFO — [Omega] Boucle de trading démarrée
+2026-05-04 01:43:35,611 [discord.gateway] INFO — Shard ID None has connected to Gateway (Session ID: 5e06ebb4886aabdb454158e398a6fd2b).
+2026-05-04 01:43:37,617 [__main__] INFO — [Discord] Connecté : Chouchou Alpha#6729
+2026-05-04 01:43:38,028 [__main__] INFO — [Discord] 8 commandes synchronisées

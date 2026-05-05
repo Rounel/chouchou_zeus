@@ -1,0 +1,65 @@
+2026-05-04 02:03:58,164 [__main__] INFO � [MT5] Connect�
+2026-05-04 02:03:58,164 [discord.client] WARNING � PyNaCl is not installed, voice will NOT be supported
+2026-05-04 02:03:58,165 [discord.client] WARNING � davey is not installed, voice will NOT be supported
+2026-05-04 02:03:58,165 [__main__] INFO � [Omega] Initialis� | Balance=3672.51$ | Paires=['XAUUSD', 'EURUSD', 'GBPUSD', 'BTCUSD']
+2026-05-04 02:03:58,166 [discord.ext.commands.bot] WARNING � Privileged message content intent is missing, commands may not work as expected.
+2026-05-04 02:03:58,166 [discord.client] INFO � logging in using static token
+2026-05-04 02:03:58,167 [__main__] INFO � [Omega] Boucle de trading d�marr�e
+2026-05-04 02:04:00,980 [discord.gateway] INFO � Shard ID None has connected to Gateway (Session ID: 60b9cca8d41991bc25d24ef9de19e44f).
+2026-05-04 02:04:02,987 [__main__] INFO � [Discord] Connect� : Chouchou Alpha#6729
+2026-05-04 02:04:03,416 [__main__] INFO � [Discord] 8 commandes synchronis�es
+2026-05-04 03:18:57,650 [discord.gateway] INFO � Shard ID None has successfully RESUMED session 60b9cca8d41991bc25d24ef9de19e44f.
+2026-05-04 04:03:58,885 [__main__] INFO � [SMC] XAUUSD SELL | entry=4609.67000 | SL=4614.25099 | TP=4598.21752 | RR=2.5 | conf=75% | Bias BEARISH + Sweep + OB
+2026-05-04 04:03:59,097 [__main__] INFO � [Trade] OUVERT XAUUSD SELL @ 4609.67 | SL=4614.250992991522 TP=4598.217517521194 lot=0.06
+2026-05-04 04:33:23,533 [discord.gateway] INFO � Shard ID None has successfully RESUMED session 60b9cca8d41991bc25d24ef9de19e44f.
+2026-05-04 04:54:57,476 [discord.gateway] INFO � Shard ID None has successfully RESUMED session 60b9cca8d41991bc25d24ef9de19e44f.
+2026-05-04 05:27:39,549 [discord.gateway] INFO � Shard ID None has successfully RESUMED session 60b9cca8d41991bc25d24ef9de19e44f.
+2026-05-05 05:08:42,647 [__main__] INFO — [MT5] Connecté
+2026-05-05 05:08:42,648 [discord.client] WARNING — PyNaCl is not installed, voice will NOT be supported
+2026-05-05 05:08:42,648 [discord.client] WARNING — davey is not installed, voice will NOT be supported
+2026-05-05 05:08:42,649 [__main__] INFO — [Omega] Initialisé | Balance=10000.60$ | Paires=['XAUUSD', 'EURUSD', 'GBPUSD', 'BTCUSD']
+2026-05-05 05:08:42,649 [discord.ext.commands.bot] WARNING — Privileged message content intent is missing, commands may not work as expected.
+2026-05-05 05:08:42,650 [discord.client] INFO — logging in using static token
+2026-05-05 05:08:42,650 [__main__] INFO — [Omega] Boucle de trading démarrée
+2026-05-05 05:08:45,383 [discord.gateway] INFO — Shard ID None has connected to Gateway (Session ID: b5c8c02757591a1245e94cb1c74738d9).
+2026-05-05 05:08:47,392 [__main__] INFO — [Discord] Connecté : Zeus#6922
+2026-05-05 05:08:47,707 [__main__] INFO — [Discord] 8 commandes synchronisées
+2026-05-05 05:53:10,987 [discord.gateway] INFO — Shard ID None has successfully RESUMED session b5c8c02757591a1245e94cb1c74738d9.
+2026-05-05 05:53:42,858 [__main__] INFO — [SMC] XAUUSD SELL | entry=4548.82000 | SL=4547.66025 | TP=4545.92062 | RR=2.5 | conf=75% | Bias BEARISH + Sweep + OB
+2026-05-05 05:53:42,863 [__main__] ERROR — [MT5] Erreur ordre : OrderSendResult(retcode=10016, deal=0, order=0, volume=0.0, price=0.0, bid=0.0, ask=0.0, comment='Invalid stops', request_id=0, retcode_external=0, request=TradeRequest(action=1, magic=20240101, order=0, symbol='XAUUSD', volume=1.33, price=4548.82, stoplimit=0.0, sl=4547.660247271221, tp=4545.920618178054, deviation=20, type=1, type_filling=1, type_time=0, expiration=0, comment='zeus_smc', position=0, position_by=0))
+2026-05-05 06:18:43,007 [__main__] INFO — [SMC] GBPUSD SELL | entry=1.35256 | SL=1.35271 | TP=1.35219 | RR=2.5 | conf=75% | Bias BEARISH + Sweep + OB
+2026-05-05 06:18:43,267 [__main__] INFO — [Trade] OUVERT GBPUSD SELL @ 1.35256 | SL=1.352707385710024 TP=1.3521915357249399 lot=5.0
+2026-05-05 06:18:44,024 [__main__] INFO — [Notif] 📉 **TRADE OUVERT** — `GBPUSD`
+Direction : `SELL`
+Entrée : `1.35256`
+SL : `1.3527
+2026-05-05 06:19:12,290 [__main__] INFO — [Notif] 🎯 **Break-Even activé** `381340186` GBPUSD → SL @ `1.35246`
+2026-05-05 06:21:28,136 [__main__] INFO — [Trade] FERMÉ GBPUSD TP | PnL=+0.02$
+2026-05-05 06:21:28,663 [__main__] INFO — [Notif] ✅ **TRADE FERMÉ** — `GBPUSD`
+Direction : `SELL`
+PnL : `+0.02$`
+⏱ `06:21 UTC`
+2026-05-05 06:38:44,105 [__main__] INFO — [SMC] EURUSD SELL | entry=1.16854 | SL=1.16892 | TP=1.16757 | RR=2.5 | conf=75% | Bias BEARISH + Sweep + OB
+2026-05-05 06:38:48,457 [__main__] INFO — [Trade] OUVERT EURUSD SELL @ 1.168535 | SL=1.1689213018619244 TP=1.1675692453451894 lot=5.0
+2026-05-05 06:38:48,928 [__main__] INFO — [Notif] 📉 **TRADE OUVERT** — `EURUSD`
+Direction : `SELL`
+Entrée : `1.168535`
+SL : `1.168
+2026-05-05 06:41:09,942 [discord.gateway] INFO — Shard ID None has successfully RESUMED session b5c8c02757591a1245e94cb1c74738d9.
+2026-05-05 06:58:49,019 [__main__] INFO — [SMC] GBPUSD SELL | entry=1.35300 | SL=1.35380 | TP=1.35100 | RR=2.5 | conf=75% | Bias BEARISH + Sweep + OB
+2026-05-05 06:58:49,202 [__main__] INFO — [Trade] OUVERT GBPUSD SELL @ 1.353 | SL=1.35380003047253 TP=1.3509999238186752 lot=5.0
+2026-05-05 06:58:49,671 [__main__] INFO — [Notif] 📉 **TRADE OUVERT** — `GBPUSD`
+Direction : `SELL`
+Entrée : `1.353`
+SL : `1.353800
+2026-05-05 07:05:05,176 [__main__] INFO — [Trade] FERMÉ EURUSD SL | PnL=-0.02$
+2026-05-05 07:05:06,026 [__main__] INFO — [Notif] ❌ **TRADE FERMÉ** — `EURUSD`
+Direction : `SELL`
+PnL : `-0.02$`
+⏱ `07:05 UTC`
+2026-05-05 07:07:06,136 [__main__] INFO — [Trade] FERMÉ GBPUSD SL | PnL=-0.04$
+2026-05-05 07:07:06,813 [__main__] INFO — [Notif] ❌ **TRADE FERMÉ** — `GBPUSD`
+Direction : `SELL`
+PnL : `-0.04$`
+⏱ `07:07 UTC`
+2026-05-05 07:19:14,154 [discord.gateway] INFO — Shard ID None has successfully RESUMED session b5c8c02757591a1245e94cb1c74738d9.

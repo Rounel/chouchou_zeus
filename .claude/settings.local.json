@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\fabel\\\\Documents\\\\in\\\\chouchou\\\\zeus\" -Force | Where-Object { $_.Name -ne '.venv' })"
+    ]
+  }
+}
